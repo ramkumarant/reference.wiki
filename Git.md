@@ -96,7 +96,7 @@ Change directory to <REPO_NAME>.
 git show-ref
 git update-ref -d refs/original/refs/heads/master
 git filter-branch --force --index-filter "git rm -rf --cached --ignore-unmatch test.md" HEAD
-git push --force -all
+git push --force --all
 ```
 
 ### Git
