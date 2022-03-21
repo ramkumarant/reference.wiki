@@ -21,7 +21,7 @@ keytool -list -v -keystore localhost-truststore.jks -storepass changeit
 
 ### Create self-signed keystore with SAN certificate
 ```
-keytool -keypasswd -alias "localhost" -keypass changeit -new changeit -keystore localhost.jks -storepass changeit
+keytool -v -genkey -keyalg RSA -keysize 2048 -validity 1825 -alias "localhost" -dname "CN=localhost, OU=Unit-01, O=Org-01, L=Chennai, C=IN" -ext san=dns:example.com,ip:192.168.1.1 -keystore localhost.jks -storepass changeit -keypass changeit
 keytool -list -v -keystore localhost.jks -storepass changeit
 ```
 
