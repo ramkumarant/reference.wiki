@@ -1,6 +1,6 @@
 ### Generate your private key and public certificate
 ```
-openssl req -newkey rsa:2048 -nodes -keyout key.pem -x509 -days 365 -subj "/C=IN/ST=TN/L=Chennai/O=Self Organization/OU=Self/CN=localhost" -out certificate.pem
+openssl req -newkey rsa:2048 -nodes -keyout key.pem -x509 -days 365 -subj "/C=IN/ST=TN/L=Chennai/O=Org-01/OU=Unit-01/CN=localhost" -out certificate.pem
 ```
 
 ### Generate your private key and public certificate with SAN
@@ -18,8 +18,8 @@ prompt = no
 C = IN
 ST = Tamil Nadu
 L = Chennai
-O = localhost
-OU = MyDivision
+O = Org-01
+OU = Unit-01
 CN = localhost
 
 [v3_req]
