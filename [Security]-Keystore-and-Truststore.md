@@ -1,3 +1,10 @@
+### Create self-signed keystore with SAN certificate
+```
+keytool -keypasswd -alias "localhost" -keypass changeit -new changeit2 -keystore localhost.jks -storepass changeit
+keytool -list -v -keystore localhost.jks -storepass changeit2
+```
+
+
 ### Change keystore password
 ```
 keytool -keypasswd -alias "localhost" -keypass changeit -new changeit2 -keystore localhost.jks -storepass changeit
