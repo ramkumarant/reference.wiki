@@ -21,7 +21,7 @@ set MAVEN_HOME=E:\apps\apache-maven-3.5.4
 set MAVEN_OPTS=-Xms1024m -Xmx2048m -XX:MaxPermSize=512m -agentlib:jdwp=transport=dt_socket,address=9999,server=y,suspend=n
 set GIT_SSH=C:\Program Files (x86)\GitExtensions\PuTTY\plink.exe
 set OPENSSL_CONF=E:\apps\httpd-2.4.48-win64-VS16\Apache24\conf\openssl.cnf
-set PATH=%JAVA_HOME%\bin;%MAVEN_HOME%\bin;%PATH%;
+set PATH=%JAVA_HOME%\bin;%MAVEN_HOME%\bin;%PATH%;D:\apps\httpd-2.4.48-win64-VS16\Apache24\bin;
 ```
 ### Maven commands
 ```
