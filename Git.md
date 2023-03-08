@@ -1,10 +1,11 @@
 ### Configuration
 ```
 git config --global http.sslVerify false
+git config --global rebase.autoStash true
 git config --global pull.rebase true
+git config --global core.longpaths true
 git config --global diff.guitool kdiff3
 git config --global merge.tool kdiff3
-git config --global rebase.autoStash true
 git config --global user.name "Ramkumaran T"
 git config --global user.email "ramkumaran.t@test.com"
 ```
